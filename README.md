@@ -15,3 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <img width="698" height="580" alt="自我介绍截图" src="https://github.com/user-attachments/assets/528de4e0-b83f-4a04-93e1-2f3df0d6847e" />
+<img width="1630" height="807" alt="屏幕截图 2026-03-22 181948" src="https://github.com/user-attachments/assets/70bc4876-1a8e-4833-bba0-1496664448bc" />
